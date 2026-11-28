@@ -1,0 +1,7 @@
+#!name = Reloc定位增强
+#!desc = 拒绝访问 gs-loc.apple.com 与 gs-loc-cn.apple.com
+#!system = iOS,iPadOS,macOS
+
+[Rule]
+DOMAIN,gs-loc.apple.com,REJECT
+DOMAIN,gs-loc-cn.apple.com,REJECT
