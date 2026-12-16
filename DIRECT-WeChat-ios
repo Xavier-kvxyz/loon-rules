@@ -1,4 +1,4 @@
-#WeChat直连ios端
+#WeChat直连手机端
 
 DOMAIN,apd-pcdnwxlogin.teg.tencent-cloud.net,WeChat
 DOMAIN,btrace.qq.com,WeChat
@@ -40,3 +40,6 @@ DOMAIN-SUFFIX,wx.qq.com,WeChat
 DOMAIN-SUFFIX,wxapp.tc.qq.com,WeChat
 DOMAIN-SUFFIX,wxs.qq.com,WeChat
 DOMAIN-SUFFIX,yun-hl.3g.qq.com,WeChat
+USER-AGENT,MicroMessenger*,WeChat
+USER-AGENT,WeChat*,WeChat
+IP-ASN,132203,WeChat
