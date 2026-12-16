@@ -1,0 +1,7 @@
+#位置锁定不稳可以配合代理软件增强苹果定位服务相关域名
+
+DOMAIN,gs-loc.apple.com
+DOMAIN,gs-loc-cn.apple.com
+
+
+#前面两个不稳才需要启用第三个规则，DOMAIN-SUFFIX,ls.apple.com
