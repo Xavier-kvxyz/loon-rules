@@ -1,3 +1,4 @@
 DOMAIN,api.palera.in  //ipadn直连
 DOMAIN-SUFFIX,kernelcheat.com
 DOMAIN-SUFFIX,dmit.io
+IP-CIDR,69.63.214.38/32
