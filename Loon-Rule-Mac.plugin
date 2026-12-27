@@ -1,6 +1,6 @@
 #!name = Loon-Rule-Mac
-#!desc = 整合插件：USA-rule / HK-rule / DIRECT-Wechat-mac / DIRECT-rule / REGION_SPLITTER，按策略分段
-#!author = iKeLee (整合)
+#!desc = Mac 自用规则插件
+#!author = Xavier (整合)
 
 [Rule]
 # 美国策略
