@@ -1,0 +1,68 @@
+#!name = Loon-Rule-ios
+#!desc = iOS 版整合插件：USA-rule / HK-rule / DIRECT-WeChat-ios / DIRECT-rule / REGION_SPLITTER，按策略分段
+#!author = iKeLee (整合)
+
+[Rule]
+# 美国策略
+DOMAIN-KEYWORD,ultramobile,美国手动策略
+
+# 香港策略
+DOMAIN-KEYWORD,0ruf2t,香港时延优选
+DOMAIN-KEYWORD,66111,香港时延优选
+DOMAIN-KEYWORD,bfiae,香港时延优选
+DOMAIN-SUFFIX,135ka.com,香港时延优选
+DOMAIN-SUFFIX,v8kk8.com,香港时延优选
+DOMAIN-SUFFIX,88u8u.com,香港时延优选
+DOMAIN-SUFFIX,81uuh.com,香港时延优选
+DOMAIN-SUFFIX,yvk8a.com,香港时延优选
+DOMAIN-SUFFIX,yvk8f.com,香港时延优选
+
+# 直连策略
+DOMAIN,api.palera.in,DIRECT
+DOMAIN-SUFFIX,kernelcheat.com,DIRECT
+DOMAIN-SUFFIX,dmit.io,DIRECT
+IP-CIDR,69.63.214.38/32,DIRECT
+GEOIP,CN,DIRECT
+DOMAIN,apd-pcdnwxlogin.teg.tencent-cloud.net,DIRECT
+DOMAIN,btrace.qq.com,DIRECT
+DOMAIN,dl.wechat.com,DIRECT
+DOMAIN,dldir1.qq.com,DIRECT
+DOMAIN,sgfindershort.wechat.com,DIRECT
+DOMAIN,sgilinkshort.wechat.com,DIRECT
+DOMAIN,sglong.wechat.com,DIRECT
+DOMAIN,sgminorshort.wechat.com,DIRECT
+DOMAIN,sgquic.wechat.com,DIRECT
+DOMAIN,sgshort.wechat.com,DIRECT
+DOMAIN,slife.xy-asia.com,DIRECT
+DOMAIN,soup.v.qq.com,DIRECT
+DOMAIN,tencentmap.wechat.com,DIRECT
+DOMAIN,vweixinf.tc.qq.com,DIRECT
+DOMAIN,weixin110.qq.com,DIRECT
+DOMAIN,wup.imtt.qq.com,DIRECT
+DOMAIN,wx.tenpay.com,DIRECT
+DOMAIN,wxapp.tc.qq.com,DIRECT
+DOMAIN-SUFFIX,iot-tencent.com,DIRECT
+DOMAIN-SUFFIX,lbs.gtimg.com,DIRECT
+DOMAIN-SUFFIX,map.qq.com,DIRECT
+DOMAIN-SUFFIX,qlogo.cn,DIRECT
+DOMAIN-SUFFIX,qpic.cn,DIRECT
+DOMAIN-SUFFIX,servicewechat.com,DIRECT
+DOMAIN-SUFFIX,tenpay.com,DIRECT
+DOMAIN-SUFFIX,up-hl.3g.qq.com,DIRECT
+DOMAIN-SUFFIX,vweixinthumb.tc.qq.com,DIRECT
+DOMAIN-SUFFIX,wechat.com,DIRECT
+DOMAIN-SUFFIX,wechatlegal.net,DIRECT
+DOMAIN-SUFFIX,wechatos.net,DIRECT
+DOMAIN-SUFFIX,wechatpay.com,DIRECT
+DOMAIN-SUFFIX,weixin.com,DIRECT
+DOMAIN-SUFFIX,weixin.qq.com,DIRECT
+DOMAIN-SUFFIX,weixinbridge.com,DIRECT
+DOMAIN-SUFFIX,weixinsxy.com,DIRECT
+DOMAIN-SUFFIX,wx.gtimg.com,DIRECT
+DOMAIN-SUFFIX,wx.qq.com,DIRECT
+DOMAIN-SUFFIX,wxapp.tc.qq.com,DIRECT
+DOMAIN-SUFFIX,wxs.qq.com,DIRECT
+DOMAIN-SUFFIX,yun-hl.3g.qq.com,DIRECT
+USER-AGENT,MicroMessenger*,DIRECT
+USER-AGENT,WeChat*,DIRECT
+IP-ASN,132203,DIRECT
