@@ -1,6 +1,6 @@
 #!name = Loon-Rule-ios
-#!desc = iOS 版整合插件：USA-rule / HK-rule / DIRECT-WeChat-ios / DIRECT-rule / REGION_SPLITTER，按策略分段
-#!author = iKeLee (整合)
+#!desc = iOS 自用规则插件
+#!author = Xavier (整合)
 
 [Rule]
 # 美国策略
