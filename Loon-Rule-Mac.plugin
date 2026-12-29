@@ -6,6 +6,13 @@
 # 美国策略
 DOMAIN-KEYWORD,ultramobile,美国手动策略
 
+# 香港策略
+DOMAIN-SUFFIX,v8kk8.com,香港时延优选
+DOMAIN-SUFFIX,88u8u.com,香港时延优选
+DOMAIN-SUFFIX,81uuh.com,香港时延优选
+DOMAIN-SUFFIX,yvk8a.com,香港时延优选
+DOMAIN-SUFFIX,yvk8f.com,香港时延优选
+
 # 全球策略
 DOMAIN-KEYWORD,0ruf2t,全球手动策略
 DOMAIN-KEYWORD,66111,全球手动策略
