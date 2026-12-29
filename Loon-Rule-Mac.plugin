@@ -12,13 +12,11 @@ DOMAIN-SUFFIX,88u8u.com,香港时延优选
 DOMAIN-SUFFIX,81uuh.com,香港时延优选
 DOMAIN-SUFFIX,yvk8a.com,香港时延优选
 DOMAIN-SUFFIX,yvk8f.com,香港时延优选
-
-# 全球策略
-DOMAIN-KEYWORD,0ruf2t,全球手动策略
-DOMAIN-KEYWORD,66111,全球手动策略
-DOMAIN-KEYWORD,bfiae,全球手动策略
-DOMAIN-SUFFIX,135ka.com,全球手动策略
-DOMAIN-SUFFIX,168168.io,全球手动策略
+DOMAIN-KEYWORD,0ruf2t,香港时延优选
+DOMAIN-KEYWORD,66111,香港时延优选
+DOMAIN-KEYWORD,bfiae,香港时延优选
+DOMAIN-SUFFIX,135ka.com,香港时延优选
+DOMAIN-SUFFIX,168168.io,香港时延优选
 
 # 直连策略
 PROCESS-NAME,WeChat,DIRECT
