@@ -5,11 +5,6 @@
 [Rule]
 # 美国策略
 DOMAIN-KEYWORD,ultramobile,美国手动策略
-DOMAIN-KEYWORD,0ruf2t,美国手动策略
-DOMAIN-KEYWORD,66111,美国手动策略
-DOMAIN-KEYWORD,bfiae,美国手动策略
-DOMAIN-SUFFIX,135ka.com,美国手动策略
-DOMAIN-SUFFIX,168168.io,美国手动策略
 
 # 全球策略
 DOMAIN-KEYWORD,0ruf2t,全球手动策略
