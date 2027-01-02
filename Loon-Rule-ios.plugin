@@ -23,7 +23,6 @@ DOMAIN,api.palera.in,DIRECT
 DOMAIN-SUFFIX,kernelcheat.com,DIRECT
 DOMAIN-SUFFIX,dmit.io,DIRECT
 IP-CIDR,69.63.214.38/32,DIRECT
-GEOIP,CN,DIRECT
 DOMAIN-SUFFIX,chimneys.ai,DIRECT
 DOMAIN,apd-pcdnwxlogin.teg.tencent-cloud.net,DIRECT
 DOMAIN,btrace.qq.com,DIRECT
